@@ -1,0 +1,27 @@
+{
+  "name": "シコウツール｜画面で使う思考ツール",
+  "short_name": "シコウツール",
+  "description": "電子黒板やタブレットで、付せんを書いてドラッグで動かしながら考えを整理します。Y/Xチャート、ピラミッド、クラゲチャート、ベン図、Tチャート、座標軸、自由（KJ法のグループ枠つき）。すばやく付せんを足す入力欄、色分け、元にもどす、全画面、P",
+  "id": "/shikou-tool/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#6d28d9",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
